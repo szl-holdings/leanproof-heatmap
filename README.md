@@ -24,3 +24,6 @@ Queued v0.2 (from the LAP149 Nemotron study): client-only lean4js kernel check, 
 from DSSE proof receipts, WebGPU heat layers. Nothing here auto-downloads models.
 
 Source and receipts: SZLHOLDINGS/wave-logs mesh/2026-12-08/ouroboros/frontier-push/lap150-frontier/
+
+---
+Governance: SZLHOLDINGS estate asset, provenance-governed (measured truth doctrine).
